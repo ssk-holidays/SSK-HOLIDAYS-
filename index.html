@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSK Holidays | Travels & Tourists</title>
+<meta name="description" content="SSK Holidays – premium tours, holiday packages, hotel booking, transport and customized trips.">
+<style>
+:root{--gold:#d8a72e;--gold2:#f5d77a;--black:#070707;--card:#111;--muted:#bdbdbd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#050505;color:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);border-bottom:1px solid #2c2515}
+.nav-inner{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:2px}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid var(--gold)}
+.brand span{color:var(--gold2)}
+.links{display:flex;gap:22px;font-size:14px}
+.links a:hover{color:var(--gold2)}
+.cta{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;padding:11px 18px;border-radius:24px;font-weight:800}
+.hero{min-height:100vh;padding:130px 20px 70px;display:grid;place-items:center;background:radial-gradient(circle at 75% 25%,#3b2a0d 0,#090909 35%,#050505 70%)}
+.hero-grid{max-width:1180px;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.eyebrow{color:var(--gold2);letter-spacing:4px;text-transform:uppercase;font-size:13px;font-weight:700;margin-bottom:15px}
+h1{font-size:clamp(44px,7vw,78px);line-height:1.02;margin-bottom:22px}
+.gold{color:var(--gold2)}
+.hero p{color:#ccc;max-width:600px;font-size:18px;margin-bottom:28px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:28px;font-weight:800;border:1px solid #66501c}
+.btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111}
+.btn.secondary{background:#111;color:#fff}
+.hero-logo{width:min(100%,520px);display:block;margin:auto;filter:drop-shadow(0 20px 35px rgba(0,0,0,.65));border-radius:24px}
+section{padding:85px 20px}
+.container{max-width:1180px;margin:auto}
+.section-title{text-align:center;margin-bottom:42px}
+.section-title h2{font-size:38px;margin-bottom:8px}
+.section-title p{color:#aaa}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:linear-gradient(145deg,#151515,#0c0c0c);border:1px solid #29200f;border-radius:18px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#6d541d}
+.icon{font-size:30px;margin-bottom:14px}
+.card h3{margin-bottom:7px;color:var(--gold2)}
+.card p{color:#aaa;font-size:14px}
+.packages{background:#090909}
+.package{overflow:hidden;padding:0}
+.package .pic{height:170px;background:linear-gradient(135deg,#3a2b12,#111);display:grid;place-items:center;font-size:48px}
+.package .body{padding:20px}
+.price{font-size:25px;font-weight:900;color:var(--gold2);margin-top:12px}
+.badge{display:inline-block;border:1px solid #604a16;border-radius:20px;padding:4px 10px;font-size:11px;color:var(--gold2);margin-bottom:10px}
+.enquiry{background:linear-gradient(135deg,#17120a,#080808)}
+.form{max-width:760px;margin:auto;background:#0e0e0e;border:1px solid #33270f;border-radius:22px;padding:28px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,select,textarea{width:100%;background:#070707;border:1px solid #352a13;color:#fff;padding:13px;border-radius:10px;outline:none}
+textarea{min-height:110px;resize:vertical;margin-top:15px}
+.full{grid-column:1/-1}
+.form button{margin-top:15px;width:100%;border:0;cursor:pointer}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.contact-box{background:#101010;border:1px solid #2c230f;border-radius:20px;padding:28px}
+.contact-box h3{color:var(--gold2);margin-bottom:10px}
+.contact-box p{color:#bbb;margin:8px 0}
+footer{padding:30px 20px;border-top:1px solid #28200f;text-align:center;color:#888;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;z-index:20;background:#25d366;color:white;padding:14px 18px;border-radius:30px;font-weight:900;box-shadow:0 10px 30px #000}
+@media(max-width:850px){.links{display:none}.hero-grid,.contact{grid-template-columns:1fr}.hero{padding-top:105px}.hero-logo{max-width:430px}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.grid,.fields{grid-template-columns:1fr}.full{grid-column:auto}section{padding:65px 16px}h1{font-size:46px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#home"><img src="logo.jpg" alt="SSK Holidays logo"><span>SSK HOLIDAYS</span></a>
+    <div class="links">
+      <a href="#home">Home</a><a href="#packages">Packages</a><a href="#services">Services</a><a href="#enquiry">Enquiry</a><a href="#contact">Contact</a>
+    </div>
+    <a class="cta" href="https://wa.me/918525961648?text=Hi%20SSK%20Holidays%2C%20I%20need%20a%20travel%20package.">WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Travels & Tourists</div>
+      <h1>Your Journey.<br><span class="gold">Our Priority.</span></h1>
+      <p>Premium holiday packages, hotels, transport and customized trips across Kerala, Tamil Nadu and beyond.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#packages">Explore Packages</a>
+        <a class="btn secondary" href="#enquiry">Plan My Trip</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="logo.jpg" alt="SSK Holidays">
+  </div>
+</header>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title"><h2>Travel <span class="gold">Services</span></h2><p>Everything you need for a smooth holiday.</p></div>
+    <div class="grid">
+      <div class="card"><div class="icon">🏨</div><h3>Hotel Booking</h3><p>Hotels, resorts and cottages with attractive travel-agent options.</p></div>
+      <div class="card"><div class="icon">🚐</div><h3>Cab & Transport</h3><p>Cars, tempo travellers and group transportation for your itinerary.</p></div>
+      <div class="card"><div class="icon">🏞️</div><h3>Sightseeing & Safari</h3><p>Local sightseeing, jeep safari and memorable activities.</p></div>
+      <div class="card"><div class="icon">👨‍👩‍👧</div><h3>Group Trips</h3><p>Family, friends, college, school and corporate travel packages.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="packages" id="packages">
+  <div class="container">
+    <div class="section-title"><h2>Popular <span class="gold">Packages</span></h2><p>Choose a destination and let us plan the rest.</p></div>
+    <div class="grid">
+      <div class="card package"><div class="pic">🌿</div><div class="body"><span class="badge">KERALA</span><h3>Munnar Escape</h3><p>Hill views • Tea gardens • Sightseeing</p><div class="price">From ₹4,999</div></div></div>
+      <div class="card package"><div class="pic">⛰️</div><div class="body"><span class="badge">KERALA</span><h3>Vagamon Getaway</h3><p>Hills • Meadows • Adventure</p><div class="price">From ₹4,999</div></div></div>
+      <div class="card package"><div class="pic">🐘</div><div class="body"><span class="badge">KERALA</span><h3>Thekkady Trip</h3><p>Periyar • Safari • Nature</p><div class="price">Custom Quote</div></div></div>
+      <div class="card package"><div class="pic">🌄</div><div class="body"><span class="badge">TAMIL NADU</span><h3>Kodaikanal</h3><p>Lake • Viewpoints • Hills</p><div class="price">Custom Quote</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="enquiry" class="enquiry">
+  <div class="container">
+    <div class="section-title"><h2>Plan Your <span class="gold">Trip</span></h2><p>Send your requirements directly to SSK Holidays on WhatsApp.</p></div>
+    <form class="form" onsubmit="sendWhatsApp(event)">
+      <div class="fields">
+        <input id="name" required placeholder="Your Name">
+        <input id="phone" required placeholder="WhatsApp Number">
+        <input id="destination" required placeholder="Destination (e.g. Munnar)">
+        <input id="date" type="date">
+        <input id="travellers" placeholder="No. of Travellers">
+        <select id="type"><option>Family Trip</option><option>Friends Trip</option><option>College / School Trip</option><option>Corporate Trip</option><option>Honeymoon Trip</option></select>
+      </div>
+      <textarea id="message" placeholder="Tell us your requirements..."></textarea>
+      <button class="btn primary" type="submit">Send Enquiry on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-title"><h2>Contact <span class="gold">SSK Holidays</span></h2><p>Let's turn your travel plan into a memorable journey.</p></div>
+    <div class="contact">
+      <div class="contact-box"><h3>📞 Call / WhatsApp</h3><p>+91 85259 61648</p><p>For packages, hotel booking, transport and group trips.</p><a class="btn primary" href="tel:+918525961648">Call Now</a></div>
+      <div class="contact-box"><h3>✈️ Destinations</h3><p>Munnar • Vagamon • Thekkady • Cochin</p><p>Kodaikanal • Ooty • Valparai • Athirapally</p><p>Customized South India tours available.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 SSK Holidays — Travels & Tourists. Your Journey, Our Priority.</footer>
+<a class="float" href="https://wa.me/918525961648?text=Hi%20SSK%20Holidays%2C%20I%20want%20to%20plan%20a%20trip.">💬 WhatsApp</a>
+
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  const n=document.getElementById('name').value, p=document.getElementById('phone').value;
+  const d=document.getElementById('destination').value, date=document.getElementById('date').value;
+  const t=document.getElementById('travellers').value, type=document.getElementById('type').value;
+  const m=document.getElementById('message').value;
+  const text=`SSK Holidays Trip Enquiry%0A%0AName: ${encodeURIComponent(n)}%0AWhatsApp: ${encodeURIComponent(p)}%0ADestination: ${encodeURIComponent(d)}%0ADate: ${encodeURIComponent(date)}%0ATravellers: ${encodeURIComponent(t)}%0ATrip Type: ${encodeURIComponent(type)}%0ARequirements: ${encodeURIComponent(m)}`;
+  window.open('https://wa.me/918525961648?text='+text,'_blank');
+}
+</script>
+</body>
+</html>
